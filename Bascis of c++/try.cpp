@@ -1,10 +1,9 @@
 #include <iostream>
-
+using namespace std;
 int main() {
-    int age = 25;
-
-    std::cout << age << "\n";
-    std::cout << &age << "\n";
-
+    int a=10;
+    int* b=&a;
+    *b = 5;
+    cout << a <<"\n"<< b;
     return 0;
 }
